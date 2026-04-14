@@ -1,0 +1,36 @@
+/* ************************************************************************** */
+/*                                                                            */
+/*                                                        :::      ::::::::   */
+/*   ft_strchr.c                                        :+:      :+:    :+:   */
+/*                                                    +:+ +:+         +:+     */
+/*   By: dmonseur <marvin@42.fr>                    +#+  +:+       +#+        */
+/*                                                +#+#+#+#+#+   +#+           */
+/*   Created: 2026/04/14 14:32:33 by dmonseur          #+#    #+#             */
+/*   Updated: 2026/04/14 15:34:27 by dmonseur         ###   ########.fr       */
+/*                                                                            */
+/* ************************************************************************** */
+
+char	*ft_strchr (const char *s, int c)
+{
+	char	match;
+
+	match = (char) c;
+	while (*s)
+	{
+		if (*s == match)
+			return ((char*)s);
+		s++;
+	}
+	if (match == '\0')
+		return ((char*)s)
+	return (NULL);
+}
+
+#include <stdio.h>
+
+int	main()
+{
+	char	str[] = "Can't touch this";
+	printf("%s",ft_strchr(str, 'u'));
+	return (0);
+}

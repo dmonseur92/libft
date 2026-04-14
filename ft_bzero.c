@@ -6,9 +6,11 @@
 /*   By: dmonseur <marvin@42.fr>                    +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/04/13 17:20:44 by dmonseur          #+#    #+#             */
-/*   Updated: 2026/04/13 17:26:31 by dmonseur         ###   ########.fr       */
+/*   Updated: 2026/04/14 11:44:14 by dmonseur         ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
+
+#include <stddef.h>
 
 void	bzero(void *s, size_t n)
 {
