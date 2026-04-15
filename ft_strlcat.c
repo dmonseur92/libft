@@ -10,8 +10,6 @@
 /*                                                                            */
 /* ************************************************************************** */
 
-#include <stddef.h>
-
 size_t	ft_strlcat(char *dst, const char *src, size_t size)
 {
 	size_t	len_dst;
@@ -19,7 +17,7 @@ size_t	ft_strlcat(char *dst, const char *src, size_t size)
 	size_t	i;
 
 	len_dst = 0;
-	while (dst[len_dst])
+	while (dst[len_dst] && len_dst > size)
 		len_dst++;
 	len_src = 0;
 	while (src[len_src])

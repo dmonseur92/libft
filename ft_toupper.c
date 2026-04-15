@@ -10,25 +10,9 @@
 /*                                                                            */
 /* ************************************************************************** */
 
-char	*ft_toupper(char *str)
+int	ft_toupper(int c)
 {
-	int	i;
-
-	i = 0;
-	while (str[i])
-	{
-		if (str[i] >= 'a' && str[i] <= 'z')
-			str[i] -= 32;
-		i ++;
-	}
-	return (str);
+	if (c >= 'a' && c <= 'z')
+		return (c - 32);
+	return (c);
 }
-
-/*
-#include <stdio.h>
-int	main()
-{
-	char	str[]= "Voila !";
-	printf("%s",ft_toupper(str));
-	return (0);
-}*/

@@ -3,15 +3,16 @@
 /*                                                        :::      ::::::::   */
 /*   ft_isprint.c                                       :+:      :+:    :+:   */
 /*                                                    +:+ +:+         +:+     */
-/*   By: dmonseur <marvin@42.fr>                    +#+  +:+       +#+        */
+/*   By: billy <billy@student.42.fr>                +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/04/13 11:55:46 by dmonseur          #+#    #+#             */
-/*   Updated: 2026/04/13 11:56:48 by dmonseur         ###   ########.fr       */
+/*   Updated: 2026/04/14 19:03:15 by billy            ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
-int	ft_isprint(char c)
+
+int	ft_isprint(int	c)
 {
-	if (c > 31 && c < 128)
+	if (c > 31 && c < 127)
 		return (1);
 	else
 		return (0);

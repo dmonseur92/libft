@@ -21,11 +21,12 @@ char	*ft_strchr (const char *s, int c)
 			return ((char*)s);
 		s++;
 	}
-	if (match == '\0')
-		return ((char*)s)
+	if (*s == match)
+		return ((char*)s);
 	return (NULL);
 }
 
+/*
 #include <stdio.h>
 
 int	main()
@@ -33,4 +34,4 @@ int	main()
 	char	str[] = "Can't touch this";
 	printf("%s",ft_strchr(str, 'u'));
 	return (0);
-}
+}*/
