@@ -3,20 +3,20 @@
 /*                                                        :::      ::::::::   */
 /*   ft_memcpy.c                                        :+:      :+:    :+:   */
 /*                                                    +:+ +:+         +:+     */
-/*   By: dmonseur <marvin@42.fr>                    +#+  +:+       +#+        */
+/*   By: billy <billy@student.42.fr>                +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/04/13 15:19:18 by dmonseur          #+#    #+#             */
-/*   Updated: 2026/04/13 16:11:25 by dmonseur         ###   ########.fr       */
+/*   Updated: 2026/04/16 17:36:55 by billy            ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
-void	*ft_memcpy(void *dest, const void *src, size_t n)
+void *ft_memcpy(void *dest, const void *src, size_t n)
 {
-	size_t			i;
-	unsigned char	*d;
-	unsigned char	*s;
+	size_t i;
+	unsigned char *d;
+	unsigned char *s;
 
-	if(!dest && !src)
+	if (!dest && !src)
 		return (NULL);
 	d = (unsigned char *)dest;
 	s = (unsigned char *)src;
@@ -41,8 +41,8 @@ int	main()
 	printf("%s\n", str1);
 	printf("%s\n",str2);
 	ft_memcpy(str2, str1, 9);
-        printf("%s\n", str1);
-        printf("%s\n",str2);
+		printf("%s\n", str1);
+		printf("%s\n",str2);
 	return (0);
 }
 */
