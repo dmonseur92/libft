@@ -6,15 +6,15 @@
 /*   By: billy <billy@student.42.fr>                +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/04/13 15:19:18 by dmonseur          #+#    #+#             */
-/*   Updated: 2026/04/16 17:36:55 by billy            ###   ########.fr       */
+/*   Updated: 2026/04/17 11:51:00 by dmonseur         ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
-void *ft_memcpy(void *dest, const void *src, size_t n)
+void	*ft_memcpy(void *dest, const void *src, size_t n)
 {
-	size_t i;
-	unsigned char *d;
-	unsigned char *s;
+	size_t			i;
+	unsigned char	*d;
+	unsigned char	*s;
 
 	if (!dest && !src)
 		return (NULL);

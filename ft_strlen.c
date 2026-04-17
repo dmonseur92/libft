@@ -6,13 +6,13 @@
 /*   By: billy <billy@student.42.fr>                +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/04/10 11:58:00 by dmonseur          #+#    #+#             */
-/*   Updated: 2026/04/16 17:34:58 by billy            ###   ########.fr       */
+/*   Updated: 2026/04/17 11:42:47 by dmonseur         ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
-size_t ft_strlen(const char *s)
+size_t	ft_strlen(const char *s)
 {
-	int i;
+	int	i;
 
 	i = 0;
 	while (s[i])

@@ -6,7 +6,7 @@
 /*   By: dmonseur <marvin@42.fr>                    +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/04/13 15:19:18 by dmonseur          #+#    #+#             */
-/*   Updated: 2026/04/13 17:19:06 by dmonseur         ###   ########.fr       */
+/*   Updated: 2026/04/17 11:44:48 by dmonseur         ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
@@ -15,10 +15,9 @@ void	*ft_memmove(void *dest, const void *src, size_t n)
 	size_t			i;
 	unsigned char	*d;
 	unsigned char	*s;
-	
-	if(!dest && !src)
-		return (NULL);
 
+	if (!dest && !src)
+		return (NULL);
 	d = (unsigned char *)dest;
 	s = (unsigned char *)src;
 	i = 0;

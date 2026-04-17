@@ -6,11 +6,11 @@
 /*   By: billy <billy@student.42.fr>                +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/04/13 11:55:46 by dmonseur          #+#    #+#             */
-/*   Updated: 2026/04/14 19:03:15 by billy            ###   ########.fr       */
+/*   Updated: 2026/04/17 11:50:07 by dmonseur         ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
-int	ft_isprint(int	c)
+int	ft_isprint(int c)
 {
 	if (c > 31 && c < 127)
 		return (1);

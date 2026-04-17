@@ -6,11 +6,11 @@
 /*   By: dmonseur <marvin@42.fr>                    +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/04/14 14:32:33 by dmonseur          #+#    #+#             */
-/*   Updated: 2026/04/14 15:34:27 by dmonseur         ###   ########.fr       */
+/*   Updated: 2026/04/17 11:47:41 by dmonseur         ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
-char	*ft_strchr (const char *s, int c)
+char	*ft_strchr(const char *s, int c)
 {
 	char	match;
 
@@ -18,11 +18,11 @@ char	*ft_strchr (const char *s, int c)
 	while (*s)
 	{
 		if (*s == match)
-			return ((char*)s);
+			return ((char *) s);
 		s++;
 	}
 	if (*s == match)
-		return ((char*)s);
+		return ((char *) s);
 	return (NULL);
 }
 
