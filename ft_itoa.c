@@ -10,9 +10,9 @@
 /*                                                                            */
 /* ************************************************************************** */
 
-#include <stdlib.h>
+#include "libft.h"
 
-int	ft_get_length(long n)
+static int	ft_get_length(long n)
 {
 	int	i;
 

@@ -10,9 +10,9 @@
 /*                                                                            */
 /* ************************************************************************** */
 
-#include <stdlib.h>
+#include "libft.h"
 
-int	ft_is_word(char a, char b, char c)
+static int	ft_is_word(char a, char b, char c)
 {
 	if ((a != c) && (b == c || b == '\0'))
 		return (1);
@@ -20,7 +20,7 @@ int	ft_is_word(char a, char b, char c)
 		return (0);
 }
 
-int	ft_count_words(char const *str, char c)
+static int	ft_count_words(char const *str, char c)
 {
 	int	i;
 	int	count;
@@ -40,21 +40,24 @@ int	ft_count_words(char const *str, char c)
 	return (count);
 }
 
-int	ft_words_len(char const *str, char c)
+static int	ft_words_len(char const *str, char c)
 {
 	int	i;
 
 	i = 0;
-	while (str[i])
-	{
-		if (ft_is_word(str[i], str[i + 1], c))
-		{
-			i++;
-			break ;
-		}
+	while (str[i] && str[i] != c )
 		i++;
-	}
 	return (i);
+}
+
+static void	ft_free(char **res, int i)
+{
+	while (i > 0)
+	{
+		i--;
+		free(res[i]);
+	}
+	free(res);
 }
 
 char	**ft_split(char const *s, char c)
@@ -76,6 +79,8 @@ char	**ft_split(char const *s, char c)
 			s++;
 		len = ft_words_len(s, c);
 		res[i] = malloc(sizeof(char) * (len + 1));
+		if (!res[i])
+			return (ft_free(res, i), NULL);
 		j = 0;
 		while (j < len)
 		{
@@ -89,20 +94,3 @@ char	**ft_split(char const *s, char c)
 	res[words] = NULL;
 	return (res);
 }
-/*
-#include <stdio.h>
-int	main()
-{
-	char str[] = "je ne veux pas    etre sep";
-	char **tab;
-	int i;
-
-	tab = ft_split(str,' ');
-	i = 0;
-	while (tab[i] != NULL)
-	{
-		printf("%s\n", tab[i]);
-        	i++;
-    	}
-	return (0);
-}*/

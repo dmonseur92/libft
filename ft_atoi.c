@@ -8,7 +8,9 @@
 /*   Created: 2026/04/10 12:05:25 by dmonseur          #+#    #+#             */
 /*   Updated: 2026/04/13 15:00:56 by dmonseur         ###   ########.fr       */
 /*                                                                            */
-/* ************************************************************************** */
+/* ****************************************************************************/
+
+#include "libft.h"
 
 int	ft_atoi(const char *nptr)
 {
@@ -34,16 +36,3 @@ int	ft_atoi(const char *nptr)
 	}
 	return (res * neg);
 }
-
-/*
-#include <stdio.h>
-#include <stdlib.h>
-int main()
-{
-        char str[] = "77878gdg";
-
-        printf("%d", ft_atoi(str));
-
-        return 0;
-}
-*/

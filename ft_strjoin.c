@@ -9,18 +9,9 @@
 /*   Updated: 2026/04/17 16:52:52 by dmonseur         ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
-/*
-#include <stdlib.h>
-size_t  ft_strlen(const char *s)
-{
-        int     i;
 
-        i = 0;
-        while (s[i])
-                i++;
-        return (i);
-}
-*/
+#include "libft.h"
+
 char	*ft_strjoin(char const *s1, char const *s2)
 {
 	char			*res;
@@ -31,13 +22,13 @@ char	*ft_strjoin(char const *s1, char const *s2)
 	if (!res)
 		return (NULL);
 	i = 0;
-	while (s1[i] && res[i])
+	while (s1[i])
 	{
 		res[i] = s1[i];
 		i++;
 	}
 	j = 0;
-	while (s2[j] && res[i + j])
+	while (s2[j])
 	{
 		res[i + j] = s2[j];
 		j++;
@@ -45,13 +36,3 @@ char	*ft_strjoin(char const *s1, char const *s2)
 	res[i + j] = '\0';
 	return (res);
 }
-/*
-#include <stdio.h>
-int	main()
-{
-	char	str1[]="Join us";
-	char	str2[]="Together";
-
-	printf("%s",ft_strjoin(str1, str2));
-	return (0);
-}*/

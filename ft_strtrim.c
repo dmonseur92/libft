@@ -10,9 +10,9 @@
 /*                                                                            */
 /* ************************************************************************** */
 
-#include <stdlib.h>
+#include "libft.h"
 
-int	isset(char const *set, char c)
+static int	isset(char const *set, char c)
 {
 	unsigned int	i;
 
@@ -26,7 +26,7 @@ int	isset(char const *set, char c)
 	return (0);
 }
 
-int	countisset(char const *s1, char const *set)
+static int	countisset(char const *s1, char const *set)
 {
 	unsigned int	i;
 
@@ -36,35 +36,35 @@ int	countisset(char const *s1, char const *set)
 	return (i);
 }
 
-int	countreverse(char const *s1, char const *set)
+static int	countreverse(char const *s1, char const *set)
 {
-	unsigned int	i;
+	unsigned int	len;
 
-	i = ft_strlen(s1);
-	while (i > 0 && isset(set, s1[i]))
-		i--;
-	return (i);
+	len = ft_strlen(s1);
+	while (len > 0 && isset(set, s1[len - 1]))
+		len--;
+	return (len);
 }
 
 char	*ft_strtrim(char const *s1, char const *set)
 {
 	char			*res;
 	unsigned int	i;
-	unsigned int	j;
-	unsigned int	count;
+	unsigned int	start;
+	unsigned int	end;
 
-	count = countisset(s1, set) + countreverse(s1, set);
-	res = malloc((ft_strlen(s1) + 1) - count);
+	start = countisset(s1, set);
+	end = countreverse(s1, set);
+	res = malloc ((end - start) + 1);
 	if (!res)
 		return (NULL);
-	i = countisset(s1, set);
-	j = 0;
-	while (i < ft_strlen(s1) - countreverse (s1, set))
+	i = 0;
+	while (start < end)
 	{
-		res[j] = s1[i];
+		res[i] = s1[start];
 		i++;
-		j++;
+		start++;
 	}
-	res[j] = '\0';
+	res[i] = '\0';
 	return (res);
 }
