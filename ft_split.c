@@ -6,7 +6,7 @@
 /*   By: dmonseur <marvin@42.fr>                    +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/04/18 15:21:51 by dmonseur          #+#    #+#             */
-/*   Updated: 2026/04/18 16:00:28 by dmonseur         ###   ########.fr       */
+/*   Updated: 2026/04/21 16:26:30 by dmonseur         ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
@@ -45,7 +45,7 @@ static int	ft_words_len(char const *str, char c)
 	int	i;
 
 	i = 0;
-	while (str[i] && str[i] != c )
+	while (str[i] && str[i] != c)
 		i++;
 	return (i);
 }
@@ -83,14 +83,8 @@ char	**ft_split(char const *s, char c)
 			return (ft_free(res, i), NULL);
 		j = 0;
 		while (j < len)
-		{
-			res[i][j] = *s;
-			j++;
-			s++;
-		}
-		res[i][j] = '\0';
-		i++;
+			res[i][j++] = *s++;
+		res[i++][j] = '\0';
 	}
-	res[words] = NULL;
-	return (res);
+	return (res[words] = NULL, res);
 }
