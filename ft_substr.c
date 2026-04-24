@@ -6,7 +6,7 @@
 /*   By: dmonseur <marvin@42.fr>                    +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/04/17 15:15:01 by dmonseur          #+#    #+#             */
-/*   Updated: 2026/04/17 16:00:44 by dmonseur         ###   ########.fr       */
+/*   Updated: 2026/04/24 15:37:38 by dmonseur         ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
@@ -17,6 +17,12 @@ char	*ft_substr(char const *s, unsigned int start, size_t len)
 	char			*res;
 	unsigned int	i;
 
+	if (!s)
+		return (NULL);
+	if (start >= ft_strlen(s))
+		return (ft_strdup(""));
+	if (len > ft_strlen(s + start))
+		len = ft_strlen(s + start);
 	res = malloc(len + 1);
 	if (!res)
 		return (NULL);

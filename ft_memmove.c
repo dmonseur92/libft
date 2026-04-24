@@ -6,7 +6,7 @@
 /*   By: dmonseur <marvin@42.fr>                    +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/04/13 15:19:18 by dmonseur          #+#    #+#             */
-/*   Updated: 2026/04/21 16:18:03 by dmonseur         ###   ########.fr       */
+/*   Updated: 2026/04/24 14:48:29 by dmonseur         ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
@@ -25,17 +25,17 @@ void	*ft_memmove(void *dest, const void *src, size_t n)
 	i = 0;
 	if (d < s)
 	{
-		while (i++ < n)
+		while (i < n)
+		{
 			d[i] = s[i];
+			i++;
+		}
 	}
 	else
 	{
 		i = n;
-		while (i > 0)
-		{
-			i--;
+		while (i--)
 			d[i] = s[i];
-		}
 	}
 	return (dest);
 }

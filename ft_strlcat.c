@@ -6,7 +6,7 @@
 /*   By: dmonseur <marvin@42.fr>                    +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/04/14 13:40:19 by dmonseur          #+#    #+#             */
-/*   Updated: 2026/04/14 14:25:26 by dmonseur         ###   ########.fr       */
+/*   Updated: 2026/04/24 15:02:23 by dmonseur         ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
@@ -19,15 +19,15 @@ size_t	ft_strlcat(char *dst, const char *src, size_t size)
 	size_t	i;
 
 	len_dst = 0;
-	while (dst[len_dst] && len_dst > size)
+	while (dst[len_dst] && len_dst < size)
 		len_dst++;
 	len_src = 0;
 	while (src[len_src])
 		len_src++;
-	if (len_dst <= size)
+	if (len_dst >= size)
 		return (len_src + size);
 	i = 0;
-	while (src[i] && (len_dst + i < size))
+	while (src[i] && (len_dst + i < size - 1))
 	{
 		dst[len_dst + i] = src[i];
 		i++;

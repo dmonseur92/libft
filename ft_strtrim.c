@@ -6,7 +6,7 @@
 /*   By: dmonseur <marvin@42.fr>                    +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/04/17 16:20:56 by dmonseur          #+#    #+#             */
-/*   Updated: 2026/04/18 16:16:14 by dmonseur         ###   ########.fr       */
+/*   Updated: 2026/04/24 15:46:49 by dmonseur         ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
@@ -53,8 +53,12 @@ char	*ft_strtrim(char const *s1, char const *set)
 	unsigned int	start;
 	unsigned int	end;
 
+	if (!s1 || !set)
+		return (NULL);
 	start = countisset(s1, set);
 	end = countreverse(s1, set);
+	if (start >= end)
+		return (ft_strdup(""));
 	res = malloc ((end - start) + 1);
 	if (!res)
 		return (NULL);

@@ -1,4 +1,4 @@
-NAME = libft.ai
+NAME = libft.a
 
 CC = gcc
 CFLAGS = -Wall -Wextra -Werror
@@ -47,6 +47,8 @@ SRC = \
 
 
 OBJ = $(SRC:.c=.o)
+
+bonus: all
 
 all: $(NAME)
 

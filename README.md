@@ -150,6 +150,8 @@ gcc -Wall -Wextra -Werror main.c -L. -lft
 - GNU C Library documentation
 - Stack Overflow
 - GeeksforGeeks
+- codequoi
+- w3schools
 
 ---
 
