@@ -6,7 +6,7 @@
 /*   By: dmonseur <marvin@42.fr>                    +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/04/21 11:03:52 by dmonseur          #+#    #+#             */
-/*   Updated: 2026/04/21 11:07:38 by dmonseur         ###   ########.fr       */
+/*   Updated: 2026/04/25 19:21:32 by dmonseur         ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
@@ -14,9 +14,9 @@
 
 int	ft_atoi(const char *nptr)
 {
-	int	res;
-	int	i;
-	int	neg;
+	long	res;
+	int		i;
+	int		neg;
 
 	i = 0;
 	neg = 1;

@@ -42,8 +42,11 @@ SRC = \
 	ft_lstdelone.c \
 	ft_lstclear.c \
 	ft_lstiter.c \
-	ft_lstmap.c
-
+	ft_lstmap.c \
+	ft_strrchr.c \
+	ft_memchr.c \
+	ft_memcmp.c \
+	ft_strnstr.c
 
 
 OBJ = $(SRC:.c=.o)
